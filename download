@@ -1,0 +1,18 @@
+# Large raw audio datasets (host on Google Drive and link in README.md)
+datasets/
+noisebank/
+raw_audio/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python & MATLAB cache/temp files
+__pycache__/
+*.pyc
+*.asv
+*.mex*
+
+# OS files
+.DS_Store
+Thumbs.db
